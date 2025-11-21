@@ -1,0 +1,89 @@
+/* Container principal */
+.user-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+}
+
+/* Titre */
+.title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+/* La liste (enlève les points et gère la grille) */
+.user-list {
+  list-style-type: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* La carte individuelle */
+.user-card {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Effet au survol de la souris */
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  border-color: #007bff;
+}
+
+/* Header layout inside a card */
+.user-top{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+
+.avatar{
+  width:56px;
+  height:56px;
+  border-radius:10px;
+  object-fit:cover;
+  background: linear-gradient(180deg, #f0f4ff, #e6eefc);
+  border: 1px solid #e8eefc;
+}
+
+.user-info{ display:flex; gap:8px; align-items:center; }
+.user-icon{ width:18px; height:18px; color:#7b8aa1; display:inline-block }
+.email-icon{ width:16px; height:16px; color:#9aa4b2; margin-right:6px }
+
+.user-contact{ display:flex; align-items:center; gap:8px; margin-top:4px }
+
+/* Texte à l'intérieur de la carte */
+.user-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #2c3e50;
+}
+
+.user-email {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* États de chargement et d'erreur */
+.loading, .error {
+  text-align: center;
+  padding: 50px;
+  font-size: 1.2rem;
+}
+.error {
+  color: #e74c3c;
+}
